@@ -1,17 +1,20 @@
 import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
+import ReactDOM from 'react-dom/client'; // Asegúrate de importar desde 'react-dom/client'
+import './index.css';  // Estilos globales
+import 'bootstrap/dist/css/bootstrap.min.css';  // Estilos de Bootstrap
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
+// Crear el contenedor de la raíz usando createRoot
 const root = ReactDOM.createRoot(document.getElementById('root'));
+
+// Usar root.render para renderizar la aplicación
 root.render(
   <React.StrictMode>
     <App />
   </React.StrictMode>
 );
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
+// Si quieres medir el rendimiento en tu app, puedes pasar una función
 reportWebVitals();
+
